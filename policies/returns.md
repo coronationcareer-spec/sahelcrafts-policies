@@ -4,7 +4,7 @@
 **Owner:** Customer Experience
 
 ## Eligibility
-Items can be returned within 7 days of delivery if unused and in original packaging.
+Items can be returned within 14 days of delivery if unused and in original packaging.
 
 ## Exclusions
 - Custom-engraved items
